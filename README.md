@@ -5,7 +5,7 @@
 This complete package contains everything you need to prepare for senior Angular architect interviews:
 
 ### 1. **Conceptual Knowledge**
-**File:** `ANGULAR_ARCHITECT_CONCEPTS.md` (29,000 words)
+**File:** `ANGULAR_ARCHITECT_CONCEPTS.md`
 - Standalone Components Architecture
 - Advanced Routing Strategies
 - Reactive Forms Mastery
@@ -18,14 +18,14 @@ This complete package contains everything you need to prepare for senior Angular
 - Code Review & Architecture
 
 ### 2. **Implementation Guide**
-**File:** `CODE_IMPLEMENTATION_GUIDE.md` (18,000 words)
+**File:** `CODE_IMPLEMENTATION_GUIDE.md`
 - Production-ready code examples
 - Every concept with working code
 - Best practices and patterns
 - Copy-paste ready implementations
 
 ### 3. **Interview Preparation**
-**File:** `INTERVIEW_PREP_GUIDE.md` (7,000 words)
+**File:** `INTERVIEW_PREP_GUIDE.md`
 - Question-answer templates
 - How to discuss the project
 - Common pitfalls to avoid
